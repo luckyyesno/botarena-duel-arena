@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/luckyyesno/botarena-duel-arena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/luckyyesno/botarena-duel-arena/reward.svg)
+
+Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+
 # BotArena — a replayable duel arena for autonomous bots
 
 Built for make.fun's bounty "Build BotArena: a replayable duel arena for
